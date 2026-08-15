@@ -1,0 +1,9 @@
+# TYPESCRIPT AND ADVANCED JAVASCRIPT SBA REFLECTION #
+
+For this project, I used TypeScript, Object_Oriented Programming, Asynchronous Programming and API interaction to create an E-commerce Product Management System. I started by creating a `Product` class with all the necessary properties (ID, title, price, etc.) and used methods like `displayDetails()` and `getPriceWithDiscount` to display the product's information and calculate the product's price after applying a discount.
+
+Aside from remembering the correct placement, one challenge I ran into was grasping the concept of how data from an API connected to a TypeScript class. Since the DummyJson API returns product objects, I used `.map()` to convert each API product into an instance of my Product class. I also accidentally caused myself some confusion by using a lowercase P instead of an uppercase and had to figure out that error. It taught me the importance of knowing the difference between class names and variables. 
+
+I used `fetch()` and `async/await` to get product information from the DummyJSON API for asynchronous operations. I implemented `try/catch` to handle any errors and made a custom `ApiError` class to store both the HTTP status code and error message. After testing my error handling by altering the original url I successfully received a 404 error message.
+
+All in all, this project definitely allowed me to gain a better understanding of everything we've learned this week. After this project I can say I feel more confident working with the concepts from the module compared to when I started at the beginning of the week. I still have room for improvement of course, but nothing extra studying can't help.
